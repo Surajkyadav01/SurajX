@@ -1,0 +1,132 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+}
+
+/* =============================== */
+/* NAYA BANNER AUR RING KA CODE   */
+/* =============================== */
+
+.banner-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden; 
+}
+
+.top-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.rotating-ring {
+  position: absolute;
+  top: 12%;    /* Upar se position */
+  right: 3%;   /* Right side se position */
+  width: 18%;  /* Ring ka size */
+  aspect-ratio: 1 / 1; 
+  border: 4px dashed #00ff99; 
+  border-radius: 50%;
+  box-shadow: 0 0 15px #00ff99, inset 0 0 15px #00ff99;
+  animation: spinRing 8s linear infinite;
+  z-index: 2; 
+}
+
+.profile-front {
+  position: absolute;
+  top: 12%;    /* Ring ke barabar rakha hai */
+  right: 6%;   /* Ring ke barabar rakha hai */
+  width: 23%;  /* Ring jaisa size */
+  height: auto;
+  z-index: 3; 
+}
+
+@keyframes spinRing {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* =============================== */
+/* BAAKI PURANA STYLE NICHE HAI    */
+/* =============================== */
+
+.hero { padding: 120px 20px; }
+.hero h1 { font-size: 60px; color: #00ff99; }
+
+/* Sirf 'X' ko red karne ke liye code */
+.hero h1 .red-x {
+  color: red; /* ya phir #ff3333 neon red ke liye */
+}
+
+.hero p { font-size: 22px; color: #ccc; margin-bottom: 30px; }
+
+.buttons a {
+  padding: 12px 25px; margin: 10px;
+  text-decoration: none; border-radius: 6px;
+  font-weight: bold; transition: 0.3s;
+}
+.buttons a:active { transform: scale(0.95); }
+.btn-primary { background: #00ff99; color: black; }
+.btn-primary:hover { background: #00cc77; }
+.btn-outline { border: 2px solid #00ff99; color: #00ff99; }
+.btn-outline:hover { background: #00ff99; color: black; }
+
+.hero-whatsapp { margin-top: 50px; }
+.hero-whatsapp a {
+  padding: 12px 25px; background: #25D366;
+  color: white; border-radius: 50px; text-decoration: none;
+  font-weight: bold; transition: 0.3s;
+}
+.hero-whatsapp a:hover { background: #1ebe5d; transform: scale(1.05); }
+
+.services { padding: 80px 20px; }
+.services h2 { margin-bottom: 40px; }
+.service-box {
+  display: inline-block; background: #1c2a38;
+  padding: 25px; margin: 15px; width: 250px;
+  border-radius: 12px; transition: 0.3s;
+  position: relative; overflow: hidden; cursor: pointer;
+}
+.service-box:hover {
+  transform: translateY(-10px);
+  background: #243748; box-shadow: 0 0 25px #00ff99;
+}
+.service-box::before {
+  content: ""; position: absolute;
+  top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(0, 255, 153, 0.4), transparent);
+  transition: 0.5s;
+}
+.service-box:hover::before { left: 100%; }
+
+.counter-section { padding: 80px 20px; }
+.counter-section h2 { margin-bottom: 20px; }
+.counter { font-size: 30px; color: #00ff99; font-weight: bold; }
+
+.contact { padding: 80px 20px; }
+.contact input, .contact textarea {
+  width: 80%; max-width: 400px; padding: 10px;
+  margin: 10px 0; border: none; border-radius: 5px;
+}
+.contact button {
+  padding: 12px 25px; background: #00ff99;
+  border: none; border-radius: 6px; font-weight: bold;
+  cursor: pointer; transition: 0.3s;
+}
+.contact button:hover { background: #00cc77; }
+.contact button:active { transform: scale(0.95); }
+
+footer { background: #111; padding: 20px; color: #aaa; }
+
+.fade { opacity: 0; transform: translateY(30px); transition: 1s; }
+.fade.show { opacity: 1; transform: translateY(0); }
+
+
+#count {
+  color: #ff3333; /* Ekdum mast cyber/neon red color */
+}
